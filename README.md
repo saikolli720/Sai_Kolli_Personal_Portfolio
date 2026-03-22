@@ -1,16 +1,180 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# Personal Portfolio – Soma Sai Ram Kolli
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A modern and responsive personal portfolio website built using React, Tailwind CSS, and Vite.
+This portfolio showcases my skills, projects, education, and contact information.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Live Demo
 
-## Expanding the ESLint configuration
+Add your deployed link here after deployment
+Example: [https://your-portfolio.vercel.app](https://your-portfolio.vercel.app)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Features
+
+* Modern UI with glassmorphism design
+* Smooth animations and transitions
+* Fully responsive (mobile and desktop)
+* Skills, Projects, Experience sections
+* Education section with academic details
+* Download CV option
+* Contact form with EmailJS integration
+
+---
+
+## Tech Stack
+
+* React.js
+* Tailwind CSS
+* Vite
+* EmailJS (for contact form)
+* Lucide Icons
+
+---
+
+## Project Structure
+
+```
+src/
+│
+├── components/        # Reusable components
+├── sections/          # Page sections (Hero, About, Contact, etc.)
+├── assets/            # Images and logos
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/YOUR_USERNAME/portfolio.git
+cd portfolio
+```
+
+---
+
+### 2. Install dependencies
+
+```
+npm install
+```
+
+---
+
+### 3. Run the project
+
+```
+npm run dev
+```
+
+Open in browser:
+
+```
+http://localhost:5173
+```
+
+---
+
+## Contact Form Setup (EmailJS)
+
+### Step 1: Create account
+
+[https://www.emailjs.com](https://www.emailjs.com)
+
+### Step 2: Create
+
+* Service ID
+* Template ID
+* Public Key
+
+---
+
+### Step 3: Install package
+
+```
+npm install @emailjs/browser
+```
+
+---
+
+### Step 4: Configure in Contact.jsx
+
+Replace the following values:
+
+```
+YOUR_SERVICE_ID
+YOUR_TEMPLATE_ID
+YOUR_PUBLIC_KEY
+```
+
+---
+
+## Resume Setup
+
+Place your resume file in:
+
+```
+public/Sai_Resume.pdf
+```
+
+Update button:
+
+```
+<a href="/Sai_Resume.pdf" target="_blank">
+```
+
+---
+
+## Deployment
+
+### Deploy using Vercel
+
+1. Push code to GitHub
+2. Go to [https://vercel.com](https://vercel.com)
+3. Import your repository
+4. Click Deploy
+
+---
+
+### Output
+
+You will get a live link like:
+
+```
+https://your-portfolio.vercel.app
+```
+
+---
+
+## Future Improvements
+
+* Add detailed project pages
+* Add GitHub statistics
+* Improve animations
+* Add custom domain
+
+---
+
+## Author
+
+Soma Sai Ram Kolli
+Email: [saikolli720@gmail.com](mailto:saikolli720@gmail.com)
+LinkedIn: [https://linkedin.com/in/kolli-soma-sairam](https://linkedin.com/in/kolli-soma-sairam)
+GitHub: [https://github.com/saikolli720](https://github.com/saikolli720)
+
+---
+
+## License
+
+This project is open source and available for use.
+
+---
+

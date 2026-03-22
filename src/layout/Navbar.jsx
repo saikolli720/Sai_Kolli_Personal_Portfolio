@@ -6,7 +6,7 @@ const navLinks = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
-  { href: "#testimonials", label: "Testimonials" },
+  { href: "#education", label: "Education" },
 ];
 
 export const Navbar = () => {
@@ -54,7 +54,7 @@ export const Navbar = () => {
 
         {/* CTA Button */}
         <div className="hidden md:block">
-          <Button size="sm">Contact Me</Button>
+          <Button size="sm" onClick={() => { setIsMobileMenuOpen(false); document.getElementById("contact").scrollIntoView({ behavior: "smooth" });}}>Contact Me</Button>
         </div>
 
         {/* Mobile Menu Button */}

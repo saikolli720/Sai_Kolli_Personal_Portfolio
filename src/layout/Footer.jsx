@@ -1,9 +1,9 @@
 import { Github, Linkedin, Twitter, Heart } from "lucide-react";
 
 const socialLinks = [
-  { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Twitter, href: "#", label: "Twitter" },
+  { icon: Github, href: "https://github.com/saikolli720", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/kolli-soma-sairam-90660829b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app", label: "LinkedIn" },
+  { icon: Twitter, href: "https://x.com/saikolli720?s=21", label: "Twitter" },
 ];
 
 const footerLinks = [
@@ -26,7 +26,7 @@ export const Footer = () => {
               PM<span className="text-primary">.</span>
             </a>
             <p className="text-sm text-muted-foreground mt-2">
-              © {currentYear} Pedro Machado. All rights reserved.
+              © {currentYear} Sai Kolli. All rights reserved.
             </p>
           </div>
 

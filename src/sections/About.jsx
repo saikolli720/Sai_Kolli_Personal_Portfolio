@@ -36,43 +36,40 @@ export const About = () => {
             <div className="animate-fade-in">
               <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase">
                 About Me
-              </span>
+          </span>
             </div>
 
             <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
-              Building the future,
+              Starting my journey,
               <span className="font-serif italic font-normal text-white">
                 {" "}
-                one component at a time.
+                building one project at a time.
               </span>
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a passionate software engineer with over 5 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
+                I'm a passionate fresher and aspiring software engineer with a strong
+                interest in building web applications. I started my journey by learning
+                how websites work and quickly developed a love for coding and problem
+                solving.
               </p>
               <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
+                I have hands-on experience with technologies like Python, Java, Front-End Development,
+                and Sql. I enjoy creating responsive and user-friendly interfaces and
+                continuously improving my skills by working on projects.
               </p>
               <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+                As a fresher, I am eager to learn, grow, and contribute to real-world
+                projects. I'm actively exploring new technologies and looking for
+                opportunities to kickstart my career in software development.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "My mission is to create digital experiences that are not just
-                functional, but truly delightful — products that users love to
-                use and developers love to maintain."
+                "My goal is to learn, build, and grow every day — creating useful and
+                meaningful applications while improving my skills as a developer.""
               </p>
             </div>
           </div>
